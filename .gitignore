@@ -1,0 +1,26 @@
+# Виртуальное окружение
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# pytest cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Тестовые файлы
+math.csv
+physics.csv
+programming.csv
